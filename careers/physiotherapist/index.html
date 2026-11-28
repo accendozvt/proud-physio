@@ -106,6 +106,7 @@
   ]
 }
 </script>
+<script src="/assets/js/analytics.js?v=20261128" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -335,6 +336,7 @@
         form.hidden = true;
         done.hidden = false;
         done.focus();
+        if (window.gtag) window.gtag('event', 'job_application', { job_role: 'physiotherapist' });
         return;
       }
       finish();
