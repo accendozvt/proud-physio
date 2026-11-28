@@ -16,6 +16,17 @@ DirectoryIndex index.html
   # /path/name.html  ->  /path/name/   (legacy links to the old flat .html pages)
   RewriteCond %{THE_REQUEST} \s/+(.+)\.html[?\s] [NC]
   RewriteRule ^(.+)\.html$ /$1/ [R=301,L]
+
+  # Old WordPress site (replaced June 2026): send its posts and archives to the matching new pages
+  RewriteRule ^2025/11/22/why-postpartum-care-with-physiotherapy-is-the-missing-piece-of-motherhood-malayalam/?$ /blog/postpartum-physiotherapy/ [R=301,L,NC]
+  RewriteRule ^the-infopark-syndrome/?$ /blog/back-pain-desk-workers/ [R=301,L,NC]
+  RewriteRule ^services/home-care-physiotherapy/home-care-physiotherapy-in-kochi/?$ /services/home-care-physiotherapy/ [R=301,L,NC]
+  RewriteRule ^20[0-9][0-9]/[0-9][0-9]/[0-9][0-9]/[^/]+/?$ /blog/ [R=301,L]
+  RewriteRule ^(feed|category/.+|tag/.+)/?$ /blog/ [R=301,L,NC]
+  RewriteRule ^author/.+$ /about/ [R=301,L,NC]
+  # ...and tell crawlers its WordPress system paths are gone for good (410)
+  RewriteRule ^(wp-admin|wp-content|wp-includes|wp-json)(/.*)?$ - [G,L,NC]
+  RewriteRule ^(wp-[a-z-]+|xmlrpc)\.php$ - [G,L,NC]
 </IfModule>
 
 # Custom 404 page (returns HTTP 404)
