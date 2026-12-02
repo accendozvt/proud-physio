@@ -24,6 +24,16 @@ DirectoryIndex index.html
   RewriteRule ^20[0-9][0-9]/[0-9][0-9]/[0-9][0-9]/[^/]+/?$ /blog/ [R=301,L]
   RewriteRule ^(feed|category/.+|tag/.+)/?$ /blog/ [R=301,L,NC]
   RewriteRule ^author/.+$ /about/ [R=301,L,NC]
+  # Dec 2026: overlapping pages merged into their main pages
+  RewriteRule ^services/ergonomic-nutrition-lifestyle-guidance/?$ /services/posture-correction/#ergonomics [R=301,L,NE,NC]
+  RewriteRule ^services/recurrence-management/?$ /services/musculoskeletal-sports-physiotherapy/#prevention [R=301,L,NE,NC]
+  RewriteRule ^conditions/hemiparesis/?$ /conditions/stroke/#one-sided-weakness [R=301,L,NE,NC]
+  RewriteRule ^blog/home-care-physiotherapy/?$ /services/home-care-physiotherapy/ [R=301,L,NC]
+  RewriteRule ^blog/tennis-elbow-physiotherapy/?$ /conditions/tennis-elbow/ [R=301,L,NC]
+  RewriteRule ^blog/knee-pain-physiotherapy/?$ /blog/knee-osteoarthritis-exercise-first/ [R=301,L,NC]
+  RewriteRule ^blog/back-pain-latest-guidelines/?$ /blog/why-does-lower-back-hurt/ [R=301,L,NC]
+  # Internal social-media drafts are not public pages
+  RewriteRule ^blog/(.+/)?social(-media-posts)?\.txt$ - [R=404,L,NC]
   # ...and tell crawlers its WordPress system paths are gone for good (410)
   RewriteRule ^(wp-admin|wp-content|wp-includes|wp-json)(/.*)?$ - [G,L,NC]
   RewriteRule ^(wp-[a-z-]+|xmlrpc)\.php$ - [G,L,NC]
