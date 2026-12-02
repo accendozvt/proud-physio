@@ -66,6 +66,9 @@
 .apply-error p { margin: 0 !important; }
 .apply-error p + p { margin-top: 6px !important; }
 .apply-error a { color: #8a2b1d; font-weight: 700; }
+.apply-check { display: flex !important; align-items: flex-start; gap: 10px; font-weight: 500 !important; font-size: 14px !important; color: var(--text) !important; cursor: pointer; }
+.apply-check input { width: 20px !important; height: 20px; flex: none; margin: 1px 0 0; padding: 0 !important; accent-color: var(--blue); }
+.apply-check a { color: var(--blue); font-weight: 700; }
 .apply-action { display: flex; align-items: center; justify-content: space-between; gap: 14px 20px; flex-wrap: wrap; }
 .apply-action p { font-size: 13px; color: #6b7a70; margin: 0 !important; max-width: 360px; line-height: 1.5; }
 .apply-btn { display: inline-flex; align-items: center; gap: 10px; background: var(--grad); color: #fff; border: 0; font: inherit; font-weight: 700; font-size: 16px; padding: 14px 30px; border-radius: 30px; cursor: pointer; }
@@ -106,7 +109,7 @@
   ]
 }
 </script>
-<script src="/assets/js/analytics.js?v=20261128" defer></script>
+<script src="/assets/js/analytics.js?v=20261203" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -227,8 +230,9 @@
           </div>
           <div class="wide"><label for="apply-message">Anything else we should know? <small>(optional)</small></label><textarea id="apply-message" name="message" maxlength="1500" placeholder="Where you work now, your notice period, the languages you speak…"></textarea></div>
           <div class="wide apply-error" id="applyError" role="alert" hidden></div>
+          <div class="wide"><label class="apply-check" for="apply-consent"><input id="apply-consent" name="consent" type="checkbox" value="yes" required> <span>I agree that Proud Physio &amp; Wellness may use my details and CV to assess this application, as explained in the <a href="/privacy/">privacy notice</a>.</span></label></div>
           <div class="wide apply-action">
-            <p>Your details and CV go only to the Proud Physio &amp; Wellness team.</p>
+            <p>We use your details and CV only to assess this application. They are emailed to our clinic inbox and deleted within 6 months if you are not hired.</p>
             <button class="apply-btn" id="applyBtn" type="submit"><span id="applyBtnText">Send application</span> <i class="fas fa-arrow-right"></i></button>
           </div>
           <noscript class="wide"><p><a href="mailto:proudphysio1@gmail.com?subject=Physiotherapist%20%E2%80%93%20Kakkanad">Email your CV to proudphysio1@gmail.com with the subject “Physiotherapist – Kakkanad”</a></p></noscript>
@@ -397,7 +401,7 @@
     </div>
   </div>
   <div class="sf-bottom">
-    <p>&copy; 2026 <strong style="color:#fff">Proud Physio &amp; Wellness</strong>. All rights reserved. &nbsp;|&nbsp; <a href="/">proudphysio.com</a></p>
+    <p>&copy; 2026 <strong style="color:#fff">Proud Physio &amp; Wellness</strong>. All rights reserved. &nbsp;|&nbsp; <a href="/">proudphysio.com</a> &nbsp;|&nbsp; <a href="/privacy/">Privacy notice</a></p>
   </div>
 </footer>
 
