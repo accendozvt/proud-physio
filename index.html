@@ -1103,7 +1103,7 @@
       <div class="visit-info-strip">
         <div class="visit-info-box">
           <div class="info-title"><i class="fas fa-clock"></i> Operational Hours</div>
-          <div class="info-val">Everyday: 08:00 AM to 10:00 PM</div>
+          <div class="info-val">Mon–Sat: 08:00 AM to 10:00 PM<br>Sunday: 09:00 AM to 07:00 PM</div>
         </div>
         <div class="visit-info-box" style="background: var(--blue-dark);">
           <div class="info-title"><i class="fas fa-share-alt"></i> Follow Us</div>
@@ -1271,7 +1271,7 @@
     </div>
     <div class="faq-item">
       <div class="faq-q">What are your clinic timings? <i class="fas fa-plus"></i></div>
-      <div class="faq-a">We are open every day from 08:00 AM to 10:00 PM, making it easy to schedule appointments around your work and family commitments.</div>
+      <div class="faq-a">We are open Monday to Saturday from 8:00 AM to 10:00 PM and on Sunday from 9:00 AM to 7:00 PM, making it easy to schedule appointments around your work and family commitments.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">Where is your physiotherapy clinic located? <i class="fas fa-plus"></i></div>
@@ -1479,7 +1479,7 @@
         <li><i class="fas fa-map-marker-alt"></i><span>SRA 26-C, Crash Rd, Vazhakkala, Kakkanad, Kochi, Kerala 682021</span></li>
         <li><i class="fas fa-phone"></i><a href="tel:+918089414419">+91 80894 14419</a></li>
         <li><i class="fas fa-envelope"></i><a href="mailto:proudphysio1@gmail.com">proudphysio1@gmail.com</a></li>
-        <li><i class="fas fa-clock"></i><span>Open every day, 8:00 AM to 10:00 PM</span></li>
+        <li><i class="fas fa-clock"></i><span>Mon–Sat 8:00 AM to 10:00 PM, Sun 9:00 AM to 7:00 PM</span></li>
       </ul>
     </div>
   </div>
@@ -1723,9 +1723,14 @@
   ],
   "openingHoursSpecification": [{
     "@type": "OpeningHoursSpecification",
-    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
     "opens": "08:00",
     "closes": "22:00"
+  },{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": "Sunday",
+    "opens": "09:00",
+    "closes": "19:00"
   }],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -1770,7 +1775,7 @@
     { "@type": "Question", "name": "Is physiotherapy available for children?", "acceptedAnswer": { "@type": "Answer", "text": "We provide paediatric physiotherapy with friendly, compassionate care tailored to each child's unique stage of physical development, treating a wide range of childhood conditions." } },
     { "@type": "Question", "name": "Do you treat elderly patients?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Our geriatric physiotherapy focuses on improving mobility, balance and independence for older adults, helping maintain quality of life through compassionate, evidence-based treatment." } },
     { "@type": "Question", "name": "Can physiotherapy help after surgery?", "acceptedAnswer": { "@type": "Answer", "text": "Post-surgical rehabilitation is one of our core services. We help you rebuild strength and balance and restore confidence in movement through safe, guided rehabilitation exercise programmes." } },
-    { "@type": "Question", "name": "What are your clinic timings?", "acceptedAnswer": { "@type": "Answer", "text": "We are open every day from 08:00 AM to 10:00 PM, making it easy to schedule appointments around your work and family commitments." } },
+    { "@type": "Question", "name": "What are your clinic timings?", "acceptedAnswer": { "@type": "Answer", "text": "We are open Monday to Saturday from 8:00 AM to 10:00 PM and on Sunday from 9:00 AM to 7:00 PM, making it easy to schedule appointments around your work and family commitments." } },
     { "@type": "Question", "name": "Where is your physiotherapy clinic located?", "acceptedAnswer": { "@type": "Answer", "text": "Our clinic is located at SRA 26-C, Crash Rd, Vazhakkala, Kakkanad, Kochi, Kerala 682021, easily accessible from across Kochi and Ernakulam." } },
     { "@type": "Question", "name": "How do I book an appointment?", "acceptedAnswer": { "@type": "Answer", "text": "Call us at +91 80894 14419, email proudphysio1@gmail.com, or tap Book An Appointment on this page to message us on WhatsApp. Our team will confirm a convenient time for you." } },
     { "@type": "Question", "name": "Will my first physiotherapy session hurt?", "acceptedAnswer": { "@type": "Answer", "text": "Your first session is mostly an assessment. Treatment is always within your comfort level, our physiotherapists work with you to manage pain, not increase it, and explain every step along the way." } },
