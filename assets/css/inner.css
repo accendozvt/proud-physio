@@ -254,4 +254,5 @@ footer a { color: #8cc63f; text-decoration: none; }
 .related-links a { color: var(--blue); font-weight: 700; text-decoration: none; }
 .related-links a:hover { text-decoration: underline; }
 .related-links small { display: block; color: #6b7a70; font-weight: 500; }
+.related-links ul + h2 { margin-top: 18px !important; }
 @media (max-width: 640px) { .related-links ul { grid-template-columns: 1fr; } .redflag { padding: 18px; } }
