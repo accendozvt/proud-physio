@@ -9,7 +9,7 @@ Proud Physio & Wellness helps people recover from injuries, manage chronic condi
 - **Location:** SRA 26-C, Crash Rd, Vazhakkala, Kakkanad, Kochi, Kerala 682021, India
 - **Phone:** +91 80894 14419
 - **Email:** proudphysio1@gmail.com
-- **Hours:** Every day, 08:00 AM to 10:00 PM
+- **Hours:** Monday to Saturday 08:00 AM to 10:00 PM; Sunday 09:00 AM to 07:00 PM
 - **Website:** https://proudphysio.com/
 - **Service area:** Kakkanad, Kochi, Ernakulam and surrounding areas (in-clinic and home-care)
 
@@ -18,27 +18,25 @@ Proud Physio & Wellness helps people recover from injuries, manage chronic condi
 Each service has a dedicated page with details, conditions treated and FAQs:
 
 - [Home Care Physiotherapy](https://proudphysio.com/services/home-care-physiotherapy/), specialised physiotherapy delivered at the patient's home for those unable to travel, across Kakkanad, Kochi and Ernakulam.
-- [Musculoskeletal & Sports Physiotherapy](https://proudphysio.com/services/musculoskeletal-sports-physiotherapy/), treatment of back and neck pain, joint, muscle and ligament injuries through targeted exercise, manual therapy and education.
+- [Musculoskeletal & Sports Physiotherapy](https://proudphysio.com/services/musculoskeletal-sports-physiotherapy/), treatment of back and neck pain, joint, muscle and ligament injuries through targeted exercise, manual therapy and education, plus screening and strength programmes for recurring pain and injury prevention.
 - [Neurological Rehabilitation](https://proudphysio.com/services/neurological-rehabilitation/), care for stroke, multiple sclerosis, Parkinson's disease and other neurological conditions.
 - [Paediatric Physiotherapy](https://proudphysio.com/services/paediatric-physiotherapy/), compassionate, play-based, child-focused care across a wide range of conditions including developmental delay and cerebral palsy.
 - [Geriatric Physiotherapy](https://proudphysio.com/services/geriatric-physiotherapy/), improving mobility, balance, fall prevention and independence for older adults.
 - [Women's Health Physiotherapy](https://proudphysio.com/services/womens-health-physiotherapy/), pelvic floor dysfunction, prenatal and postnatal support from a female physiotherapist.
 - [Post-Surgical Rehabilitation](https://proudphysio.com/services/post-surgical-rehabilitation/), rebuilding strength, balance and confidence in movement after knee/hip replacement, ACL and other surgeries.
-- [Ergonomic, Nutrition & Lifestyle Guidance](https://proudphysio.com/services/ergonomic-nutrition-lifestyle-guidance/), workstation ergonomics, posture and lifestyle strategies to support overall physical and mental performance.
-- [Recurrence Management](https://proudphysio.com/services/recurrence-management/), identifying root causes of recurring pain and preventing future injury.
 - [Online Physiotherapy](https://proudphysio.com/services/online-physiotherapy/), expert assessment and guided exercise therapy over video call, for follow-ups, busy professionals and patients away from Kochi (including NRIs).
 - [Myofascial & Active Release Therapy](https://proudphysio.com/services/myofascial-release-therapy/), hands-on soft-tissue techniques that release tight fascia, trigger points and muscle knots.
 - [Taping & Cupping](https://proudphysio.com/services/taping-cupping/), kinesiology taping to support injured joints and cupping therapy to release tight muscles and improve circulation.
-- [Posture Correction](https://proudphysio.com/services/posture-correction/), assessment and correction of tech neck, rounded shoulders and desk-related posture problems.
+- [Posture Correction](https://proudphysio.com/services/posture-correction/), assessment and correction of tech neck, rounded shoulders and desk-related posture problems, including workstation ergonomics at the office or at home.
 - [Dry Needling](https://proudphysio.com/services/dry-needling/), fine sterile needles into muscle trigger points to relieve pain and restore movement, performed by a trained physiotherapist.
-- [Ultrasound Physiotherapy](https://proudphysio.com/services/ultrasound-physiotherapy/), therapeutic ultrasound delivering deep, gentle heat to soft tissue to reduce pain and inflammation and speed healing of tendons, ligaments and muscle.
+- [Ultrasound Physiotherapy](https://proudphysio.com/services/ultrasound-physiotherapy/), therapeutic ultrasound delivering deep, gentle heat to soft tissue that some patients find eases pain in tendons, ligaments and muscle; used only alongside exercise.
 - [TECAR Therapy](https://proudphysio.com/services/tecar-therapy/), Transfer of Energy Capacitive and Resistive: radiofrequency energy that creates deep, natural warmth in muscles, tendons and joints to reduce pain and swelling and improve mobility; used for tendinitis, stiff muscles, trigger points, sprains, sports injuries, post-surgical recovery and musculoskeletal conditions.
 
 ## Conditions We Treat
 
 Each condition has a dedicated page explaining the condition and how our physiotherapy helps. Full list at [Conditions We Treat](https://proudphysio.com/conditions/).
 
-- Neurological: [Stroke](https://proudphysio.com/conditions/stroke/), [Parkinson's Disease](https://proudphysio.com/conditions/parkinsons-disease/), [Spinal Cord Injury](https://proudphysio.com/conditions/spinal-cord-injury/), [Neuropathy](https://proudphysio.com/conditions/neuropathy/), [Hemiparesis](https://proudphysio.com/conditions/hemiparesis/).
+- Neurological: [Stroke](https://proudphysio.com/conditions/stroke/), [Parkinson's Disease](https://proudphysio.com/conditions/parkinsons-disease/), [Spinal Cord Injury](https://proudphysio.com/conditions/spinal-cord-injury/), [Neuropathy](https://proudphysio.com/conditions/neuropathy/).
 - Orthopedic: [Back Pain](https://proudphysio.com/conditions/back-pain/), [Neck Pain](https://proudphysio.com/conditions/neck-pain/), [Knee Pain](https://proudphysio.com/conditions/knee-pain/), [Ankle Sprain](https://proudphysio.com/conditions/ankle-sprain/), [Tennis Elbow](https://proudphysio.com/conditions/tennis-elbow/), [Sports Injuries](https://proudphysio.com/conditions/sports-injuries/).
 - Paediatric: [Developmental Delay](https://proudphysio.com/conditions/developmental-delay/), [Cerebral Palsy](https://proudphysio.com/conditions/cerebral-palsy/), [Muscular Dystrophy](https://proudphysio.com/conditions/muscular-dystrophy/), [Down Syndrome](https://proudphysio.com/conditions/down-syndrome/), [Autism](https://proudphysio.com/conditions/autism/).
 - Women's Health: [PCOS](https://proudphysio.com/conditions/pcos/), [Diastasis Recti](https://proudphysio.com/conditions/diastasis-recti/), [Antenatal & Postnatal](https://proudphysio.com/conditions/antenatal-postnatal/), [Pelvic Floor Dysfunction](https://proudphysio.com/conditions/pelvic-floor-dysfunction/).
@@ -67,13 +65,9 @@ Each condition has a dedicated page explaining the condition and how our physiot
 - [Blog](https://proudphysio.com/blog/): All physiotherapy tips and insights.
 - [Careers](https://proudphysio.com/careers/): Open positions at the clinic. Now hiring: [Physiotherapist (Male)](https://proudphysio.com/careers/physiotherapist/), full-time in Kakkanad, BPT with at least 1 year of experience; apply online with a CV.
 - [Blog: Back Pain from Desk Work, a Guide for Kochi's IT Professionals](https://proudphysio.com/blog/back-pain-desk-workers/)
-- [Blog: Knee Pain, Causes, Treatment and Avoiding Surgery](https://proudphysio.com/blog/knee-pain-physiotherapy/)
 - [Blog: Stroke Rehabilitation at Home](https://proudphysio.com/blog/stroke-rehabilitation-at-home/)
 - [Blog: How Physiotherapy Protects Your Heart (World Physiotherapy Day)](https://proudphysio.com/blog/how-physiotherapy-protects-your-heart/)
 - [Blog: Postpartum Care and Physiotherapy](https://proudphysio.com/blog/postpartum-physiotherapy/)
-- [Blog: Tennis Elbow and Physiotherapy](https://proudphysio.com/blog/tennis-elbow-physiotherapy/)
-- [Blog: Home Care Physiotherapy in Kakkanad](https://proudphysio.com/blog/home-care-physiotherapy/)
-- [Blog: What the Latest Research Says About Back Pain (Why Rest and Scans Are Out)](https://proudphysio.com/blog/back-pain-latest-guidelines/)
 - [Blog: Knee Osteoarthritis: Why Exercise Is Now the First Treatment, Not Surgery](https://proudphysio.com/blog/knee-osteoarthritis-exercise-first/)
 - [Blog: Dry Needling for Muscle Pain: What the Evidence Actually Shows](https://proudphysio.com/blog/dry-needling-evidence/)
 - [Blog: Shockwave Therapy for Heel and Elbow Pain: How It Works](https://proudphysio.com/blog/shockwave-therapy-explained/)
@@ -93,6 +87,10 @@ Each condition has a dedicated page explaining the condition and how our physiot
 - [Blog: Sciatica: Why That Shooting Leg Pain Happens and How to Treat It](https://proudphysio.com/blog/sciatica-explained/)
 - [Blog: Monsoon and Joint Pain in Kerala: Why It Flares and What Helps](https://proudphysio.com/blog/monsoon-joint-pain-kerala/)
 - [Blog: Physiotherapy and Ayurveda in Kerala: How They Can Work Together](https://proudphysio.com/blog/physiotherapy-and-ayurveda-kerala/)
+
+## Privacy
+
+How we handle personal data: [Privacy notice](https://proudphysio.com/privacy/).
 
 ## Contact
 

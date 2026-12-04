@@ -228,3 +228,33 @@ footer a { color: #8cc63f; text-decoration: none; }
 /* never let long words or wide content force the page to scroll sideways */
 .article-body { overflow-wrap: break-word; }
 .article-body img, .article-body table { max-width: 100%; }
+
+/* ---------- Red-flag safety box ---------- */
+.redflag { background: #fff5f3; border: 1.5px solid #f2c2b9; border-left: 6px solid #c0392b; border-radius: 14px; padding: 20px 24px; margin: 28px 0; font-size: 15.5px; }
+.article-body .redflag h3, .redflag h3 { color: #a12a1c; font-size: 18.5px; font-weight: 800; margin: 0 0 8px; }
+.redflag h4 { color: #a12a1c; font-size: 15.5px; font-weight: 800; margin: 14px 0 4px; }
+.redflag p { margin: 6px 0 !important; }
+.redflag ul { margin: 6px 0 8px 20px !important; padding: 0; }
+.redflag li { margin: 4px 0; }
+.redflag a { color: #a12a1c; font-weight: 800; }
+.redflag .rf-soon { border-top: 1px solid #f2c2b9; margin-top: 12px !important; padding-top: 10px; font-size: 14.5px; }
+
+/* ---------- Reviewer byline ---------- */
+.reviewed { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; background: var(--light); border: 1px solid var(--border); border-radius: 14px; padding: 12px 16px; margin: 0 0 24px; font-size: 14px; line-height: 1.45; color: var(--text); }
+.reviewed img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; object-position: top; background: var(--green-soft); flex: none; }
+.reviewed strong { color: var(--dark); }
+.reviewed a { color: var(--blue); font-weight: 700; text-decoration: none; }
+.reviewed .rv-date { color: #6b7a70; }
+
+/* ---------- Related reading block ---------- */
+.related-links { background: var(--light); border: 1px solid var(--border); border-radius: 16px; padding: 20px 24px; margin: 34px 0 0; }
+.article-body .related-links h2, .related-links h2 { font-size: 20px; margin: 0 0 10px; }
+.related-links ul { list-style: none; margin: 0 !important; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 22px; }
+.related-links li { margin: 0; }
+.related-links a { color: var(--blue); font-weight: 700; text-decoration: none; }
+.related-links a:hover { text-decoration: underline; }
+.related-links small { display: block; color: #6b7a70; font-weight: 500; }
+.related-links ul + h2 { margin-top: 18px !important; }
+@media (max-width: 640px) { .related-links ul { grid-template-columns: 1fr; } .redflag { padding: 18px; } }
+.article-body [id] { scroll-margin-top: 110px; }
+.related-links h2::before { display: none !important; }

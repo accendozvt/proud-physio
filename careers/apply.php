@@ -253,6 +253,8 @@ if (!in_array($qualification, QUALIFICATIONS, true)) fail(400, 'Please choose yo
 $experience = line('experience', 40);
 if (!in_array($experience, EXPERIENCE, true)) fail(400, 'Please choose your experience.', ['field' => 'experience']);
 
+if (line('consent', 10) !== 'yes') fail(400, 'Please tick the box to agree to how we use your application.', ['field' => 'consent']);
+
 $place = line('place', 100);
 $message = para('message', 1500);
 
@@ -296,6 +298,7 @@ $rows = [
   ['Lives in', $place !== '' ? $place : '—'],
   ['Qualification', $qualification],
   ['Experience', $experience],
+  ['Consent', 'Agreed to the privacy notice (proudphysio.com/privacy/); delete within 6 months if not hired'],
 ];
 
 $text = "New job application from proudphysio.com/careers\n\n";
