@@ -17,6 +17,10 @@ DirectoryIndex index.html
   RewriteCond %{THE_REQUEST} \s/+(.+)\.html[?\s] [NC]
   RewriteRule ^(.+)\.html$ /$1/ [R=301,L]
 
+  # Spam query URLs left from the old site's hack (/?e=123...): send to the clean home page
+  RewriteCond %{QUERY_STRING} (^|&)e=[0-9]+ [NC]
+  RewriteRule ^$ /? [R=301,L]
+
   # Old WordPress site (replaced June 2026): send its posts and archives to the matching new pages
   RewriteRule ^2025/11/22/why-postpartum-care-with-physiotherapy-is-the-missing-piece-of-motherhood-malayalam/?$ /blog/postpartum-physiotherapy/ [R=301,L,NC]
   RewriteRule ^the-infopark-syndrome/?$ /blog/back-pain-desk-workers/ [R=301,L,NC]
