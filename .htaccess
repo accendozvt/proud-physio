@@ -39,6 +39,8 @@ DirectoryIndex index.html
   RewriteRule ^blog/tennis-elbow-physiotherapy/?$ /conditions/tennis-elbow/ [R=301,L,NC]
   RewriteRule ^blog/knee-pain-physiotherapy/?$ /blog/knee-osteoarthritis-exercise-first/ [R=301,L,NC]
   RewriteRule ^blog/back-pain-latest-guidelines/?$ /blog/why-does-lower-back-hurt/ [R=301,L,NC]
+  # Physiotherapist job closed 27 Dec 2026: old links go to the careers page
+  RewriteRule ^careers/physiotherapist(/.*)?$ /careers/ [R=301,L,NC]
   # Internal social-media drafts are not public pages
   RewriteRule ^blog/(.+/)?social(-media-posts)?\.txt$ - [R=404,L,NC]
   # ...and tell crawlers its WordPress system paths are gone for good (410)
