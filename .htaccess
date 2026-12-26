@@ -4,6 +4,9 @@ DirectoryIndex index.html
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
+  # Hidden files (.gitignore, .claude/...) are not public; .well-known stays open for SSL checks
+  RewriteRule (^|/)\.(?!well-known(/|$)) - [R=404,L]
+
   # Canonical host: force HTTPS + apex (non-www) in a single 301
   RewriteCond %{HTTPS} off [OR]
   RewriteCond %{HTTP_HOST} ^www\. [NC]

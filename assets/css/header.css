@@ -35,7 +35,7 @@
 .mn-mega-inner { max-width: 1200px; margin: 0 auto; }
 .mn-mega-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 20px; flex-wrap: wrap; }
 .mn-mega-head h3 { font-size: 18px; font-weight: 800; color: #11283a; margin: 0; }
-.mn-mega-head p { font-size: 13px; color: #7a8a80; margin: 0; }
+.mn-mega-head p { font-size: 13px; color: #5a685f; margin: 0; }
 .mn-viewall { font-size: 13px; font-weight: 700; color: #43781d; text-decoration: none; white-space: nowrap; }
 .mn-viewall:hover { text-decoration: underline; }
 
@@ -133,7 +133,7 @@
 .pp-quick { position: fixed; right: 22px; bottom: 22px; z-index: 900; display: flex; gap: 10px; }
 .pp-quick a { display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; font: 700 15px/1 "DM Sans", system-ui, sans-serif; color: #fff; border-radius: 999px; box-shadow: 0 8px 24px rgba(17,40,58,.22); }
 .pp-quick .pp-q-call { display: none; background: #43781d; }
-.pp-quick .pp-q-wa { width: 58px; height: 58px; background: #1f9e4f; font-size: 0; }
+.pp-quick .pp-q-wa { width: 58px; height: 58px; background: #187c3e; font-size: 0; }
 .pp-quick .pp-q-wa .wa-i { width: 30px; height: 30px; }
 .pp-quick a:hover { filter: brightness(1.08); }
 .pp-quick a:focus-visible { outline: 3px solid #11283a; outline-offset: 3px; }
