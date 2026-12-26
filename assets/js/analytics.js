@@ -7,7 +7,7 @@
 // (the privacy page has one).
 //
 // Besides page views (and GA's enhanced measurement), it reports the actions that bring patients in:
-//   phone_click, whatsapp_click, email_click, book_click, and job_application (sent by the careers form).
+//   phone_click, whatsapp_click, email_click and book_click.
 (function () {
   var ID = 'G-6FML077SQR';
   var KEY = 'pp_consent';
